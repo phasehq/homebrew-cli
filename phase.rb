@@ -5,21 +5,21 @@
 class Phase < Formula
   desc "Securely manage your secrets and environment variables with Phase."
   homepage "https://github.com/phasehq/cli"
-  version "2.3.3"
+  version "3.0.0"
   license "GPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/phasehq/cli/releases/download/v2.3.3/phase_cli_2.3.3_darwin_amd64"
-      sha256 "6506e8e4e0581b357b1373bf1780b2698982ecc27aa8be4c04186675f5392d1a"
+      url "https://github.com/phasehq/cli/releases/download/v3.0.0/phase_cli_3.0.0_darwin_amd64"
+      sha256 "1b1f26f7632731269fde147c6ca17d4bf99e2653d3d5d3099af3051afd945d41"
 
       define_method(:install) do
         bin.install Dir.glob("phase_cli_*").first => "phase"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/phasehq/cli/releases/download/v2.3.3/phase_cli_2.3.3_darwin_arm64"
-      sha256 "b107ef18606e99e29839cfef0424829339eefda7fed6eaf1e5be5c5f5d4eccc7"
+      url "https://github.com/phasehq/cli/releases/download/v3.0.0/phase_cli_3.0.0_darwin_arm64"
+      sha256 "1905c6ea7017c9e24f9234e1bcf5d4a3bb92acf18ccaba8e6d90fea7c0a9977e"
 
       define_method(:install) do
         bin.install Dir.glob("phase_cli_*").first => "phase"
@@ -29,15 +29,15 @@ class Phase < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/phasehq/cli/releases/download/v2.3.3/phase_cli_2.3.3_linux_amd64"
-      sha256 "8915c38624226ee4394ad65a816894fd9630764aabfb2816377077e9dcde028f"
+      url "https://github.com/phasehq/cli/releases/download/v3.0.0/phase_cli_3.0.0_linux_amd64"
+      sha256 "1f89793637f05199e54e6a60919c9c817035e7f3b2742bccb15b01f3d47587f6"
       define_method(:install) do
         bin.install Dir.glob("phase_cli_*").first => "phase"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/phasehq/cli/releases/download/v2.3.3/phase_cli_2.3.3_linux_arm64"
-      sha256 "291cfee83ff56defd9b98a7b0e35138af9ac2e33ba183c4bda980efb4c958f11"
+      url "https://github.com/phasehq/cli/releases/download/v3.0.0/phase_cli_3.0.0_linux_arm64"
+      sha256 "4e35071be7d75460a65175d27299573dd40d361fd135b8f72fdaaaf4e164c5ce"
       define_method(:install) do
         bin.install Dir.glob("phase_cli_*").first => "phase"
       end
